@@ -1,0 +1,15 @@
+{
+  "schema": "rescuecue-local-v1",
+  "template": true,
+  "raw_root": "../private/dataset",
+  "splits_csv": "../private/splits.csv",
+  "output_root": "../runs/prepared",
+  "teacher_sources": {
+    "full": "../private/teachers/full.pth",
+    "shared": "../private/teachers/shared.pth"
+  },
+  "runtime": {
+    "backend": "reference",
+    "bank_residency": "single"
+  }
+}

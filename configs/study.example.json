@@ -1,0 +1,20 @@
+{
+  "schema": "crpd-rescuecue-dataset498-combined3-config-v6-geometryA",
+  "template": true,
+  "dataset498_root": "../private/dataset",
+  "full_teacher_source": "../private/dataset",
+  "source_manifest": "../private/source_manifest.json",
+  "output_root": "../runs/prepared",
+  "teacher_sources": {
+    "full": "../private/teachers/full",
+    "shared": "../private/teachers/shared"
+  },
+  "teacher_ready_receipts": {
+    "full": "../private/teachers/full/READY.json",
+    "shared": "../private/teachers/shared/READY.json"
+  },
+  "runtime": {
+    "backend": "reference",
+    "bank_residency": "single"
+  }
+}
